@@ -1,0 +1,49 @@
+﻿# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytype/
+.pytest_cache/
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Streamlit & secrets ---
+.streamlit/secrets.toml
+secrets*.toml
+*.env
+.env.*
+*.ini
+
+# --- Node (if present) ---
+node_modules/
+npm-debug.log*
+
+# --- Editors/IDE ---
+.vscode/
+*.code-workspace
+.idea/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Misc ---
+*.sqlite3
